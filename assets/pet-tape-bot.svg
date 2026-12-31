@@ -1,0 +1,28 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="24,83 78,107 104,92 50,68" fill="#000000" />
+  <path d="M22,22 L38,14 Q42,13 47,15 L91,33 Q96,35 96,41 L96,86 Q96,91 91,94 L77,102 L22,78 Z" fill="#C8C8C0" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="22,22 39,14 93,35 76,43" fill="#FFFFFF" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" />
+  <polygon points="82,48 90,44 90,56 82,60" fill="#E8E8E0" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="82,66 90,62 90,77 82,81" fill="#DCDCD4" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+  <polygon points="59,23 70,18 83,23 72,28" fill="#FF5252" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="59,23 72,28 72,33 59,28" fill="#FF2A2A" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="72,28 83,23 83,28 72,33" fill="#CC1818" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M20,25 Q20,19 25,22 L73,41 Q78,43 78,49 L78,97 Q78,103 72,100 L25,81 Q20,79 20,73 Z" fill="#F2F2F0" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+  <polygon points="25,32 72,51 72,77 25,58" fill="#E2E2DA" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="28,36 69,53 69,71 28,54" fill="#111111" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <g transform="translate(39, 50) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="6.2" ry="7.6" fill="#F2F2F0" stroke="#000000" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="2.6" fill="#FF2A2A" />
+    <line x1="0" y1="-6" x2="0" y2="-3.2" stroke="#000000" stroke-width="1.6" />
+    <line x1="0" y1="3.2" x2="0" y2="6" stroke="#000000" stroke-width="1.6" />
+  </g>
+  <g transform="translate(58, 57.8) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="6.2" ry="7.6" fill="#F2F2F0" stroke="#000000" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="2.6" fill="#FF2A2A" />
+    <line x1="0" y1="-6" x2="0" y2="-3.2" stroke="#000000" stroke-width="1.6" />
+    <line x1="0" y1="3.2" x2="0" y2="6" stroke="#000000" stroke-width="1.6" />
+  </g>
+  <polygon points="31,67 66,81 62,90 35,79" fill="#DCDCD4" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+  <circle cx="41" cy="76" r="1.5" fill="#111111" />
+  <circle cx="56" cy="82" r="1.5" fill="#111111" />
+</svg>
