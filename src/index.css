@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    background: transparent !important;
+    font-family: "IBM Plex Mono", "Vazirmatn", monospace;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes blink-cursor {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.brutal-cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1.05em;
+  background-color: #000000;
+  vertical-align: text-bottom;
+  margin-inline-start: 3px;
+  animation: blink-cursor 0.9s steps(1, end) infinite;
+}
+
+.brutal-shadow {
+  box-shadow: 5px 5px 0px #000000;
+}
+
+.brutal-shadow-sm {
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.brutal-3d-surface {
+  box-shadow:
+    inset 2px 2px 0px #ffffff,
+    inset -2px -2px 0px #c8c8c0,
+    5px 5px 0px #000000;
+}
+
+.brutal-dark .brutal-3d-surface {
+  box-shadow:
+    inset 2px 2px 0px #333333,
+    inset -2px -2px 0px #0a0a0a,
+    5px 5px 0px #000000;
+}
+
+.brutal-3d-key {
+  box-shadow:
+    inset 1.5px 1.5px 0px rgba(255, 255, 255, 0.75),
+    inset -1.5px -1.5px 0px rgba(0, 0, 0, 0.22);
+  transition: transform 60ms steps(2, end), box-shadow 60ms steps(2, end);
+}
+
+.brutal-3d-key:active {
+  transform: translate(1px, 1px);
+  box-shadow: inset 1.5px 1.5px 0px rgba(0, 0, 0, 0.25);
+}
+
+.brutal-btn {
+  transition: transform 60ms steps(2, end), box-shadow 60ms steps(2, end);
+}
+
+.brutal-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #000000;
+}
