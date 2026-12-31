@@ -43,6 +43,7 @@ if ($installedExe) {
     $sc.WorkingDirectory = Split-Path $installedExe
     $sc.IconLocation = "$installedExe,0"
     $sc.Save()
+    Start-Process -FilePath "ie4uinit.exe" -ArgumentList "-show" -NoNewWindow -ErrorAction SilentlyContinue
     Write-Host "Desktop shortcut ready: $shortcutPath" -ForegroundColor Green
     Start-Process -FilePath $installedExe
 }
