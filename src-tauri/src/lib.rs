@@ -287,8 +287,7 @@ pub fn run() {
             let quit_item = MenuItem::with_id(app, "quit", "Quit", true, None::<&str>)?;
             let menu = Menu::with_items(app, &[&toggle_item, &settings_item, &quit_item])?;
 
-            let _tray = TrayIconBuilder::new()
-                .icon(app.default_window_icon().unwrap().clone())
+            let mut tray_builder = TrayIconBuilder::new()
                 .tooltip("VoxaType // 01")
                 .menu(&menu)
                 .on_menu_event(|app, event| match event.id.as_ref() {
@@ -308,10 +307,28 @@ pub fn run() {
                         app.exit(0);
                     }
                     _ => {}
-                })
-                .build(app)?;
+                });
 
-            app.global_shortcut().register(default_hotkey)?;
+            if let Some(icon) = app.default_window_icon().cloned() {
+                tray_builder = tray_builder.icon(icon);
+            }
+            let _tray = tray_builder.build(app)?;
+
+            // Register default hotkey without crashing if another app already holds Alt+Space
+            if app.global_shortcut().register(default_hotkey).is_err() {
+                let fallback = Shortcut::new(Some(Modifiers::CONTROL | Modifiers::SHIFT), Code::Space);
+                if app.global_shortcut().register(fallback).is_ok() {
+                    let cfg = app.state::<HotkeyConfig>();
+                    if let Ok(mut s) = cfg.shortcut.lock() {
+                        *s = fallback;
+                    };
+                }
+            }
+
+            if let Some(window) = app.get_webview_window("main") {
+                let _ = window.show();
+            }
+
             asr::preload_if_installed(app.handle());
             Ok(())
         })
