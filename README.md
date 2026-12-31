@@ -24,6 +24,12 @@
 > [!NOTE]
 > **100% On-Device & Zero Cloud:** VoxaType runs speech recognition, voice activity detection, and language identification locally on your CPU. Audio never leaves your machine.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="VoxaType Demo" width="840" />
+  <br />
+  <sub><a href="assets/demo.mp4">Download / Watch 720p MP4 Promo</a></sub>
+</p>
+
 ## Overview
 
 **VoxaType** is a fast, ultra-lightweight desktop voice-to-text, live dictation, and voice notes application powered by [`TinyASR`](https://github.com/dkaraush/tinyasr) (INT4 quantized Zipformer models) and **Tauri v2**.
